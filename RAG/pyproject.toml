@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "eduguard-rag"
+version = "0.1.0"
+description = "Multi-user RAG platform for educational chatbots"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+flask = "^3.0.2"
+flask-sqlalchemy = "^3.1.1"
+flask-login = "^0.6.3"
+flask-cors = "^4.0.0"
+werkzeug = "^3.0.1"
+python-dotenv = "^1.0.1"
+sentence-transformers = "^2.5.1"
+chromadb = "^0.4.24"
+pypdf = "^4.2.0"
+google-generativeai = "^0.3.2"
+groq = "^0.4.2"
+email-validator = "^2.1.0.post1"
+langchain = "~0.1.0"
+langchain-community = "~0.0.28"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

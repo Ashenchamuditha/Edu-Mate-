@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: eduguard-backend
+  datasource:
+    url: jdbc:postgresql://150.230.141.154:5432/eduguard
+    username: user
+    password: user
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: aiedumate@gmail.com
+    password: gtlgwdayzgqtljzg
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+application-security:
+  jwt:
+    secret-key: Q1e7xtR0QhV7T1X9fGhyz5RmW5rN2yUvGzA6KLfJbwE=
+    expiration: 360000000
+    refresh-token-expiration: 604800000
+
+server:
+  port: 8080
+  ssl:
+    enabled: false
+
+logging:
+  level:
+    org.springframework: INFO
+
+ragservice:
+  api:
+    url: http://127.0.0.1:5000

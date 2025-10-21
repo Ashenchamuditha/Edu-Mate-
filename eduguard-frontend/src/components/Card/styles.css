@@ -1,0 +1,31 @@
+/* Glassmorphism card effect */
+.card .ant-card-head-title {
+  text-transform: capitalize;
+}
+
+.icon {
+  font-size: 24px;
+  margin-right: 16px;
+}
+
+.calendar-icon {
+  color: #6D76ED;
+}
+
+.check-icon {
+  color: #52c41a;
+}
+
+.stop-icon {
+  color: #ff4d4f;
+}
+
+.details {
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.bold-text {
+  font-size: 16px;
+  font-weight: bold;
+}

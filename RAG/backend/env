@@ -1,0 +1,8 @@
+FLASK_SECRET_KEY='your_strong_random_secret_key'
+GEMINI_API_KEY='AIzaSyBRQIp21btDDByRaNnqu7QxMDB2npUwCa0'
+GROQ_API_KEY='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'
+DEFAULT_LLM_MODEL='deepseek-r1-distill-llama-70b'
+EMBEDDING_MODEL_NAME='sentence-transformers/all-MiniLM-L6-v2'
+DATABASE_URL='sqlite:///database.db'
+CHROMA_PERSIST_DIRECTORY='./chroma_db_store'
+DEFAULT_RAG_PROMPT_FILE='./backend/default_rag_prompt.txt'
